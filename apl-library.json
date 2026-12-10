@@ -3,7 +3,7 @@
  "package": "pyngrok",
  "version": "1.0.0",
  "title": "مكتبة pyngrok للغة APL",
- "description": "مكتبة pyngrok للغة APL. كلمات عربية للغة APL تلف حزمة pyngrok.",
+ "description": "إنشاء أنفاق عامة للتطبيقات بأسماء عربية: الوكيل والطلبات والحالة.",
  "entry": "pyngrok_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
