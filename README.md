@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pyngrok للغة APL
 
 مكتبة pyngrok للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyngrok`.
